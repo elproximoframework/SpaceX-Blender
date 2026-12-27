@@ -1,8 +1,7 @@
 # ==============================================================================
 # SpaceX-Blender (.gitignore)
-# Versiona: scripts .py, docs/manifests y escenas .blend modulares (<50 MB)
-# Ignora: zips/addons externos, texturas/HDRI pesados, capturas QA, backups y
-#         escenas .blend gigantes (>50 MB) que rozan el límite de GitHub (100 MB)
+# Versiona: scripts .py, docs/manifests y escenas .blend propias (<=100 MiB)
+# Ignora: zips/addons externos, texturas/HDRI pesados, capturas QA y backups
 # ==============================================================================
 
 # --- 1. Addons externos, zips y modelos descargados de terceros (~345 MB) ---
@@ -12,12 +11,7 @@
 addons_y_externos/*
 !addons_y_externos/blender_mcp_addon.py
 
-# --- 2. Escenas .blend gigantes (>50 MB; 78-98 MB con texturas empaquetadas) ---
-florida/*.blend
-brownsville/*.blend
-starbase/video_production/Starfactory_Produccion_Video.blend
-
-# --- 3. Librería de texturas PBR y HDRI (~147 MB; conservar solo el manifiesto) ---
+# --- 2. Librería de texturas PBR y HDRI (~147 MB; conservar solo el manifiesto) ---
 textures_pbr/*
 !textures_pbr/pbr_manifest.json
 *.exr
