@@ -12,6 +12,22 @@ addons_y_externos/*
 !addons_y_externos/blender_mcp_addon.py
 starbase/_ship_v3_hybrid_lib.blend
 
+# Escenas .blend que incrustan mallas/texturas derivadas de _ship_v3_hybrid_lib.blend (CC-BY-4.0)
+florida/lc39a_florida_booster_stacking.blend
+masseys/Masseys_SpaceX.blend
+starbase/gigabay.blend
+starbase/gigabay_animacion_booster_rollout.blend
+starbase/pad2_booster_chopsticks_test.blend
+starbase/pad2_fullstack_sqd_test.blend
+starbase/spmt_booster_pro_stand.blend
+starbase/spmt_booster_stand_preview.blend
+starbase/starship_full_stack_v3_modular.blend
+starbase/superheavy_v3_bare_lift.blend
+starbase/superheavy_v3_modular.blend
+starbase/video_production/Starfactory_Produccion_Video.blend
+starbase/video_production/pad2_hero_video.blend
+starfactory/Starfactory_SpaceX.blend
+
 # --- 2. Librería de texturas PBR y HDRI (~147 MB; conservar solo el manifiesto) ---
 textures_pbr/*
 !textures_pbr/pbr_manifest.json
