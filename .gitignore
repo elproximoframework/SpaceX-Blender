@@ -10,6 +10,7 @@
 *.7z
 addons_y_externos/*
 !addons_y_externos/blender_mcp_addon.py
+starbase/_ship_v3_hybrid_lib.blend
 
 # --- 2. Librería de texturas PBR y HDRI (~147 MB; conservar solo el manifiesto) ---
 textures_pbr/*
