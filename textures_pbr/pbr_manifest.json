@@ -1,0 +1,98 @@
+{
+  "textures": {
+    "asphalt_aerial": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\asphalt_aerial\\asphalt_aerial_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\asphalt_aerial\\asphalt_aerial_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\asphalt_aerial\\asphalt_aerial_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\asphalt_aerial\\asphalt_aerial_ao.jpg"
+    },
+    "concrete_worn": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_worn\\concrete_worn_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_worn\\concrete_worn_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_worn\\concrete_worn_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_worn\\concrete_worn_ao.jpg"
+    },
+    "concrete_clean": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_clean\\concrete_clean_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_clean\\concrete_clean_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_clean\\concrete_clean_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\concrete_clean\\concrete_clean_ao.jpg"
+    },
+    "gravel_trail": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\gravel_trail\\gravel_trail_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\gravel_trail\\gravel_trail_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\gravel_trail\\gravel_trail_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\gravel_trail\\gravel_trail_ao.jpg"
+    },
+    "coast_sand": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\coast_sand\\coast_sand_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\coast_sand\\coast_sand_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\coast_sand\\coast_sand_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\coast_sand\\coast_sand_ao.jpg"
+    },
+    "beach_sand": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\beach_sand\\beach_sand_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\beach_sand\\beach_sand_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\beach_sand\\beach_sand_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\beach_sand\\beach_sand_ao.jpg"
+    },
+    "grass_ground": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\grass_ground\\grass_ground_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\grass_ground\\grass_ground_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\grass_ground\\grass_ground_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\grass_ground\\grass_ground_ao.jpg"
+    },
+    "pine_bark": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\pine_bark\\pine_bark_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\pine_bark\\pine_bark_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\pine_bark\\pine_bark_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\pine_bark\\pine_bark_ao.jpg"
+    },
+    "metal_corrugated": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_corrugated\\metal_corrugated_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_corrugated\\metal_corrugated_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_corrugated\\metal_corrugated_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_corrugated\\metal_corrugated_ao.jpg"
+    },
+    "metal_shutter": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_shutter\\metal_shutter_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_shutter\\metal_shutter_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_shutter\\metal_shutter_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_shutter\\metal_shutter_ao.jpg"
+    },
+    "metal_plate": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_plate\\metal_plate_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_plate\\metal_plate_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_plate\\metal_plate_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_plate\\metal_plate_ao.jpg"
+    },
+    "metal_rust": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_rust\\metal_rust_diffuse.jpg",
+      "rough": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_rust\\metal_rust_rough.jpg",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_rust\\metal_rust_nor_gl.jpg",
+      "ao": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\metal_rust\\metal_rust_ao.jpg"
+    }
+  },
+  "hdris": {
+    "sky_florida_partly_cloudy": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\hdri\\sky_florida_partly_cloudy.exr",
+    "sky_texas_clear": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\hdri\\sky_texas_clear.exr"
+  },
+  "foliage": {
+    "pine_branch": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_pine_branch.png",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_pine_branch_nor.png"
+    },
+    "oak_scrub": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_oak_scrub.png",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_oak_scrub_nor.png"
+    },
+    "sabal_frond": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_sabal_frond.png",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_sabal_frond_nor.png"
+    },
+    "marsh_grass": {
+      "diffuse": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_marsh_grass.png",
+      "nor_gl": "D:\\YoutubeElProximoFrameworkEnElEspacio\\Noticias\\SpaceX\\Soporte\\SimuladorStarship\\Blender\\textures_pbr\\foliage\\foliage_marsh_grass_nor.png"
+    }
+  }
+}

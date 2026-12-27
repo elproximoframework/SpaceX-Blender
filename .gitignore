@@ -1,0 +1,58 @@
+# ==============================================================================
+# SpaceX-Blender (.gitignore)
+# Versiona: scripts .py, docs/manifests y escenas .blend modulares (<50 MB)
+# Ignora: zips/addons externos, texturas/HDRI pesados, capturas QA, backups y
+#         escenas .blend gigantes (>50 MB) que rozan el límite de GitHub (100 MB)
+# ==============================================================================
+
+# --- 1. Addons externos, zips y modelos descargados de terceros (~345 MB) ---
+*.zip
+*.rar
+*.7z
+addons_y_externos/*
+!addons_y_externos/blender_mcp_addon.py
+
+# --- 2. Escenas .blend gigantes (>50 MB; 78-98 MB con texturas empaquetadas) ---
+florida/*.blend
+brownsville/*.blend
+starbase/video_production/Starfactory_Produccion_Video.blend
+
+# --- 3. Librería de texturas PBR y HDRI (~147 MB; conservar solo el manifiesto) ---
+textures_pbr/*
+!textures_pbr/pbr_manifest.json
+*.exr
+*.hdr
+
+# --- 4. Capturas de auditoría, hojas de contacto QA y renders (~241 MB) ---
+**/qa_previews/
+**/capturas_*/
+**/render_*.png
+**/render_*.jpg
+**/render_*.jpeg
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+
+# --- 5. Backups de Blender y archivos temporales ---
+*.blend1
+*.blend2
+*.blend@
+*backup*.blend
+*copia*.blend
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- 6. Entorno y cachés de Python / IDE ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.vscode/
